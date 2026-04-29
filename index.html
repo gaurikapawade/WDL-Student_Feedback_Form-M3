@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+        <title>Student Feedback Form</title>
+        <link rel="stylesheet" href="Maincss.css">
+    </head>
+
+    <body bgcolor="#E4D3EB">
+        <!--Heading-->
+        <h1 align="center">Student Feedback Form</h1>
+        <p align="center">All fields are required unless marked as optional.</p>
+        <form action="success.html">
+        <!--Section 1: Student Information-->
+        <fieldset>
+            <legend><b>1. Student Information</b></legend>
+            <label>Full Name*</label>
+            <input type="text" placeholder="Ex: Gaurika Pawade" required><br><br>
+            <label>USN No.*</label>
+            <input type="text" placeholder="Ex: CS25140" required><br><br>
+            <label>College Email ID*</label>
+            <input type="email" placeholder="Ex: gaurikap.cse25@sbjit.edu.in" required><br><br>
+            <label>Department*</label>
+            <select required>
+                <option value="">Select department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">IT</option>
+                <option value="ME">ME</option>
+                <option value="CE">AIML</option>
+                <option value="EE">DS</option>
+            </select><br><br>
+            <label>Current Semester*</label>
+            <select required>
+                <option value="">Select semester</option>
+                <option value="1">1st Semester</option>
+                <option value="2">2nd Semester</option>
+                <option value="3">3rd Semester</option>
+                <option value="4">4th Semester</option>
+                <option value="5">5th Semester</option>
+                <option value="6">6th Semester</option>
+                <option value="7">7th Semester</option>
+                <option value="8">8th Semester</option>
+            </select><br>
+        </fieldset>
+        <br>
+
+        <!--Section 2: Course Information-->
+        <fieldset>
+            <legend><b>2. Course Information</b></legend>
+            <label>Course Name*</label>
+            <input type="text" placeholder="Ex: Web Designing" required><br><br>
+            <label>Course Code*</label>
+            <input type="text" placeholder="Ex: N_VSCCS102p" required><br><br>
+            <label>Faculty Name*</label>
+            <input type="text" placeholder="Ex: Prof. Mayur kadu" required><br><br>
+            <label>Course Type*</label>
+            <select required>
+                <option value="">Select course type</option>
+                <option value="Theory">Theory</option>
+                <option value="Practical">Practical</option>
+            </select><br><br>
+            <label>Course Completion Date*</label>
+            <input type="date" required><br>
+        </fieldset>
+        <br>
+
+        <!--Section 3: Course Difficulty-->
+        <fieldset>
+            <legend><b>3. Course Difficulty</b></legend>
+            <label>How would you rate the difficulty of the course?*</label><br><br>
+            <input type="radio"  required> 1 (Very Easy)<br>
+            <input type="radio"> 2 (Easy)<br>
+            <input type="radio"> 3 (Moderate)<br>
+            <input type="radio"> 4 (Difficult)<br>
+            <input type="radio"> 5 (Very Difficult)<br>
+        </fieldset>
+        <br>
+        <!--Section 4: Course Rating-->
+        <fieldset>
+            <legend><b>4. Course Rating</b></legend>
+            <label>How would you rate the overall quality of the course?*</label>
+            <input type="range" min="1" max="10" value="5" required>
+            <output>5</output><br><br>
+            <label>How would you rate the teaching effectiveness of the faculty?*  </label>
+            <input type="range" min="1" max="10" value="5" required>
+            <output>5</output><br><br>
+            <label>How would you rate the course materials (textbooks, online resources, etc.)?*</label>
+            <input type="range" min="1" max="10" value="5" required>
+            <output>5</output><br><br>
+            <label>How would you rate the course assignments and projects?*</label>
+            <input type="range" min="1" max="10" value="5" required>
+            <output>5</output><br><br>
+            <label>How would you rate the course overall?*</label>
+            <input type="range" min="1" max="10" value="5" required>
+            <output>5</output><br>
+        </fieldset>
+        <br>
+
+        <!--Section 5: Course Outcomes-->
+        <fieldset>
+            <legend><b>5. Course Outcomes</b></legend>
+            <label>What you have learned from this course?*</label><br><br>
+            <input type="checkbox"> I understand the fundamental concepts<br>
+            <input type="checkbox"> I gained practical skills<br>
+            <input type="checkbox"> I improved my critical thinking abilities<br>
+            <input type="checkbox"> I developed my communication skills<br>
+            <input type="checkbox"> I mastered the course content<br>
+        </fieldset>
+        <br>
+        <!--Section 6: Course Score-->
+        
+        <fieldset>
+            <legend><b>6. Course Score</b></legend>
+            <label>what was your attendance for this course?*</label>
+            <input type="number" placeholder="Ex: 85" min="75" max="100" required><br><br>
+            <label>How many classes did you attend?*</label>
+            <input type="number" placeholder="Ex: 12" required><br><br>
+            <label>what marks did you get out of 50?*</label>
+            <input type="number" placeholder="Ex: 30" min="0" max="50" required><br><br>
+        </fieldset>
+        <br>
+        <!--Section 7: Course Comments-->
+        <fieldset>
+            <legend><b>7. Course Comments</b></legend>
+            <label>What areas would you like to see improved?*</label><br>
+            <textarea placeholder="Enter your suggestions here" rows="4" cols="50" required></textarea><br><br>
+            <label>Any additional comments or feedback?</label><br>
+            <textarea placeholder="Enter your comments here" rows="4" cols="50"></textarea><br>
+        </fieldset>
+        <br>
+
+        <!--Section 8: Course Recommendation-->
+        <fieldset>
+            <legend><b>8. Course Recommendation</b></legend>
+            <label>Would you recommend this course to other students?*</label><br><br>
+            <input type="radio" required> Definitely Yes<br>
+            <input type="radio"> Probably Yes<br>
+            <input type="radio"> Not Sure<br>
+            <input type="radio"> Probably No<br>
+            <input type="radio"> Definitely No<br>
+        </fieldset>
+        <br>
+
+        <!--Section 9: Confirmation-->
+        <fieldset>
+            <legend><b>9. Confirmation</b></legend>
+            <input type="checkbox" required>
+            <label>I confirm that the information provided is accurate and truthful.*</label><br>
+        </fieldset>
+        <br>
+        
+        <!--Submit and Reset Buttons-->
+        <button type="submit">Submit Feedback</button>
+        <button type="reset">Reset Form</button>
+        </form>
+
+        <hr>
+        <!--Footer-->
+        <footer align="center" >
+            <p>For any inquiries, please contact on feedback@sbjit.edu.in</p>
+        </footer>
+    </body>
+</html>
