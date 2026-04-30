@@ -79,6 +79,10 @@ button:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 18px rgba(108, 99, 255, 0.4);
 }
+button:active {
+    transform: scale(0.96);
+    box-shadow: 0 4px 10px rgba(108, 99, 255, 0.3);
+}
 footer {
     margin-top: 10px;
     background: linear-gradient(to right, #3b2f63, #6c63ff);
