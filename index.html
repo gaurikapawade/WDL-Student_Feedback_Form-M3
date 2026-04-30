@@ -71,7 +71,7 @@
         <!--Section 3: Course Difficulty-->
         <fieldset>
             <legend><b>3. Course Difficulty</b></legend>
-            <label>How would you rate the difficulty of the course?*</label><br><br>
+            <label>How would you rate the difficulty of the course?*</label><br>
             <input type="radio"  required> 1 (Very Easy)<br>
             <input type="radio"> 2 (Easy)<br>
             <input type="radio"> 3 (Moderate)<br>
@@ -81,21 +81,20 @@
         <br>
         <!--Section 4: Course Rating-->
         <fieldset>
-            <legend><b>4. Course Rating</b></legend>
             <label>How would you rate the overall quality of the course?*</label>
-            <input type="range" min="1" max="10" value="5" required>
+            <input type="range"  min="1" max="10" value="5" oninput="this.nextElementSibling.value = this.value" required>
             <output>5</output><br><br>
-            <label>How would you rate the teaching effectiveness of the faculty?*  </label>
-            <input type="range" min="1" max="10" value="5" required>
+            <label>How would you rate the teaching effectiveness of the faculty?*</label>
+            <input type="range"  min="1" max="10" value="5" oninput="this.nextElementSibling.value = this.value" required>
             <output>5</output><br><br>
             <label>How would you rate the course materials (textbooks, online resources, etc.)?*</label>
-            <input type="range" min="1" max="10" value="5" required>
+            <input type="range"  min="1" max="10" value="5" oninput="this.nextElementSibling.value = this.value" required>
             <output>5</output><br><br>
             <label>How would you rate the course assignments and projects?*</label>
-            <input type="range" min="1" max="10" value="5" required>
+            <input type="range"  min="1" max="10" value="5" oninput="this.nextElementSibling.value = this.value" required>
             <output>5</output><br><br>
             <label>How would you rate the course overall?*</label>
-            <input type="range" min="1" max="10" value="5" required>
+            <input type="range"  min="1" max="10" value="5" oninput="this.nextElementSibling.value = this.value" required>
             <output>5</output><br>
         </fieldset>
         <br>
