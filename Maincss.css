@@ -74,6 +74,11 @@ button {
     cursor: pointer;
     font-weight: bold;
 }
+button:hover {
+    background: #5548e6;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(108, 99, 255, 0.4);
+}
 footer {
     margin-top: 10px;
     background: linear-gradient(to right, #3b2f63, #6c63ff);
